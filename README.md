@@ -1,10 +1,10 @@
 # Sebastião Rogério
 
-**Tech Lead de Busca @ FCx Labs · Professor @ Faculdade SENAC Caruaru · PhD em Engenharia da Computação**
+**System Analyst · Professor universitário · PhD em Engenharia da Computação**
 
-Trabalho com busca semântica e recuperação de informação em larga escala, ensino computação no curso de Análise e Desenvolvimento de Sistemas e pesquiso IA aplicada à saúde no [dotLAB Brazil](https://www.instagram.com/dotlabbrazil/).
+System Analyst no time de IA da FCx Labs, onde sou Tech Lead do time de busca, e professor universitário na Faculdade SENAC Caruaru, no curso de Análise e Desenvolvimento de Sistemas. Pesquisador em IA aplicada à saúde no [dotLAB Brazil](https://www.instagram.com/dotlabbrazil/) e doutor em Engenharia da Computação pela UPE.
 
-<sub>🇬🇧 Search Tech Lead at FCx Labs, computing lecturer at SENAC Caruaru and AI-for-health researcher (PhD, UPE · Erasmus+ DCU). Caruaru, Brazil.</sub>
+<sub>🇬🇧 System Analyst on the AI team at FCx Labs (Search Tech Lead), computing lecturer at SENAC Caruaru and AI-for-health researcher (PhD, UPE · Erasmus+ DCU). Caruaru, Brazil.</sub>
 
 [Site](https://sebastrogers.github.io) · [Blog](https://sebastrogers.github.io/blog.html) · [LinkedIn](https://www.linkedin.com/in/sebasti%C3%A3o-rog%C3%A9rio-ph-d-aa528533/) · [Google Scholar](https://scholar.google.com.br/citations?user=tWKswL8AAAAJ) · [ORCID](https://orcid.org/0000-0001-8109-697X) · [Lattes](http://lattes.cnpq.br/5589837708731892)
 
