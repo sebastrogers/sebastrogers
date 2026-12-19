@@ -6,44 +6,79 @@ System Analyst no time de IA da FCx Labs, onde sou Tech Lead do time de busca, e
 
 <sub>🇬🇧 System Analyst on the AI team at FCx Labs (Search Tech Lead), computing lecturer at SENAC Caruaru and AI-for-health researcher (PhD, UPE · Erasmus+ DCU). Caruaru, Brazil.</sub>
 
-[Site](https://sebastrogers.github.io) · [Blog](https://sebastrogers.github.io/blog.html) · [LinkedIn](https://www.linkedin.com/in/sebasti%C3%A3o-rog%C3%A9rio-ph-d-aa528533/) · [Google Scholar](https://scholar.google.com.br/citations?user=tWKswL8AAAAJ) · [ORCID](https://orcid.org/0000-0001-8109-697X) · [Lattes](http://lattes.cnpq.br/5589837708731892)
+```python
+class SebastiaoRogerio:
+    trabalho = "System Analyst @ FCx Labs · Tech Lead de busca, time de IA"
+    ensino   = "Professor @ Faculdade SENAC Caruaru · Coding, Cloud, Eng. de Requisitos"
+    pesquisa = "IA aplicada à saúde @ dotLAB Brazil (UPE)"
+    base     = "Caruaru, PE 🇧🇷"
 
----
-
-### No que estou trabalhando
-
-- 🔎 **Busca semântica** em produção: embeddings, ranking e avaliação de relevância
-- ✍️ Uma **série no blog sobre busca semântica**, do zero ao modelo de embeddings
-- 🎓 Aulas de **Coding, Cloud Computing e Engenharia de Requisitos** no SENAC, com jogos e projetos construídos em sala
-- 🩺 Pesquisa em **IA para saúde pública**: arboviroses, malária e hanseníase
-
-### Projetos em destaque
-
-| Projeto | O que é | Links |
-|---|---|---|
-| **Urna Aberta PE 2026** | Guia interativo dos candidatos a governador e senador de Pernambuco: propostas, processos, pesquisas e emendas | [site](https://sebastrogers.github.io/urna-aberta-pe-2026/) · [código](https://github.com/sebastrogers/urna-aberta-pe-2026) |
-| **RSL: IA em Saúde Materna** | Mapa interativo de uma revisão sistemática: grafo de artigos, mapa geográfico e gráficos (Next.js + D3) | [site](https://rsl-eduarda-web.vercel.app) · [código](https://github.com/sebastrogers/rsl-eduarda-web) |
-| **Loja de Roupas** | Projeto da disciplina de Coding: Python, POO, testes com pytest, API FastAPI e front, aula a aula | [código](https://github.com/sebastrogers/loja-roupas-gabarito) |
-| **VALERIA** | Suporte ao diagnóstico diferencial de dengue, chikungunya e zika com ML e MLOps na AWS (dotLAB) | [sobre](https://sebastrogers.github.io/projetos.html) |
-| **IAra** | Vigilância da malária na Amazônia Legal com ML, agrupamento espacial e séries temporais (dotLAB) | [sobre](https://sebastrogers.github.io/projetos.html) |
-| **ZAP Imóveis Scraper** | Crawler com Scrapy + Splash (projeto antigo, ainda o mais estrelado) | [código](https://github.com/sebastrogers/zapimoveis_scraper) |
-
-### Do blog
-
-<!-- BLOG-POSTS:START -->
-- [Como um modelo aprende a gerar embeddings](https://sebastrogers.github.io/posts/como-um-modelo-aprende-a-gerar-embeddings.html)
-- [O que é um embedding, afinal?](https://sebastrogers.github.io/posts/o-que-e-um-embedding-afinal.html)
-- [Aprender jogando: uma fazenda e uma software house em sala de aula](https://sebastrogers.github.io/posts/aprender-jogando-fazenda-e-software-house.html)
-<!-- BLOG-POSTS:END -->
-
-### Pesquisa
-
-- *Predicting Chronic Phase Progression in Chikungunya Patients Using Machine Learning Models*, SBSI 2025
-- *Integrating ML and spatial clustering for malaria case prediction in Brazil*, BMC Infectious Diseases, 2025
-- *Machine learning techniques to support clinical diagnosis of arboviral diseases*, PLOS Neglected Tropical Diseases, 2022
-
-Prêmios: melhor artigo de área no CONICAT 2025 (chatbot DIGAIR) · 2º lugar na trilha de pesquisa do SBSI 2024. [Lista completa](https://sebastrogers.github.io/publicacoes.html)
+    def mexendo_agora(self):
+        return {
+            "busca":  "recuperação de informação sobre dados em larga escala",
+            "nlp":    "embeddings em português: do BERTimbau ao aprendizado contrastivo",
+            "mlops":  "modelos em produção com MLflow, Docker e AWS serverless",
+            "saude":  "diagnóstico de arboviroses, malária e hanseníase com ML e XAI",
+            "ensino": "disciplinas viradas em jogo e APIs FastAPI construídas aula a aula",
+        }
+```
 
 ### Stack
 
-`Python` `PyTorch` `scikit-learn` `Transformers` `Busca vetorial` `MLflow` `AWS` `Docker` `SQL` `TypeScript` `Next.js` `FastAPI`
+**Linguagens** &nbsp;
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+
+**ML, NLP e busca** &nbsp;
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)
+![Embeddings](https://img.shields.io/badge/Embeddings%20%26%20busca%20vetorial-555555)
+![XAI](https://img.shields.io/badge/Explainable%20AI-555555)
+
+**MLOps e cloud** &nbsp;
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
+![Lambda](https://img.shields.io/badge/Lambda%20%C2%B7%20API%20Gateway%20%C2%B7%20CloudWatch-FF9900?logo=awslambda&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+**Dados e web** &nbsp;
+![Spark](https://img.shields.io/badge/Spark-E25A1C?logo=apachespark&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+
+### Trajetória
+
+| Quando | Onde | O quê |
+|---|---|---|
+| 2025 – hoje | **FCx Labs** | System Analyst, Tech Lead do time de busca (time de IA) |
+| 2026 – hoje | **Faculdade SENAC Caruaru** | Professor universitário em Análise e Desenvolvimento de Sistemas |
+| 2020 – hoje | **dotLAB Brazil (UPE)** | Pesquisador: VALERIA (arboviroses, ML + MLOps na AWS), CHIKA (chikungunya crônica), Hansen.ai (hanseníase com XAI); coorientação de mestrado |
+| 2025 | **Wyden** | Primeiro embaixador das Masterclasses: Fordham, Osgoode Hall Law School, University of North Texas |
+| 2024 – 2025 | **Ensineme** | Curador Adjunto de TI, antes Analista de Qualidade Pedagógica |
+| 2022 – 2025 | **UniFavip Wyden** | Professor e coordenador dos cursos de TI; Laboratório de Transformação Digital (Unimed Caruaru, APAE) |
+| 2015 – 2022 | **ETEs de Pernambuco** | Professor dos técnicos em Redes e em Desenvolvimento de Sistemas |
+
+### Formação
+
+- **Doutorado em Engenharia da Computação**, UPE (2020–2024): IA e ciência de dados aplicadas à saúde
+- **Erasmus+**, Dublin City University, Irlanda (2024): NLP para detecção de discurso de ódio
+- **Mestrado em Informática**, UFAL (2015–2017): análise de sentimentos para detecção de preconceito em texto
+- **Especialização em BI, Big Data e Analytics**, UNOPAR (2021–2022)
+- **Licenciatura em Computação**, UPE (2011–2014)
+
+### Prêmios
+
+🏆 Melhor artigo de área, CONICAT 2025 (chatbot DIGAIR) · 🥈 2º lugar na trilha de pesquisa do SBSI 2024 · Menção honrosa, UniFavip Wyden 2024 · Coordenador destaque e Estrela Acadêmica, Wyden 2023
+
+---
+
+[Site](https://sebastrogers.github.io) · [LinkedIn](https://www.linkedin.com/in/sebasti%C3%A3o-rog%C3%A9rio-ph-d-aa528533/) · [Google Scholar](https://scholar.google.com.br/citations?user=tWKswL8AAAAJ) · [ORCID](https://orcid.org/0000-0001-8109-697X) · [Lattes](http://lattes.cnpq.br/5589837708731892)
