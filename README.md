@@ -1,107 +1,49 @@
-### Hi there 👋
+# Sebastião Rogério
 
-# 👨‍💻 My name is Sebastião Rogério da Silva Neto
+**Tech Lead de Busca @ FCx Labs · Professor @ Faculdade SENAC Caruaru · PhD em Engenharia da Computação**
 
-**Ph.D. in Computer Engineering | Data Scientist & AI Researcher | Professor & Academic Coordinator | Instructional Designer | Wyden Ambassador | Erasmus+ Fellow**
+Trabalho com busca semântica e recuperação de informação em larga escala, ensino computação no curso de Análise e Desenvolvimento de Sistemas e pesquiso IA aplicada à saúde no [dotLAB Brazil](https://www.instagram.com/dotlabbrazil/).
 
-📍 Caruaru, Pernambuco, Brazil  
-✉️ [Email](mailto:sebast.rogers@gmail.com) | 🌐 [LinkedIn](https://www.linkedin.com/in/sebasti%C3%A3o-rog%C3%A9rio-ph-d-aa528533/) | 💻 [GitHub](https://github.com/sebastrogers) | 📚 [Lattes CV](http://lattes.cnpq.br/5589837708731892)
+<sub>🇬🇧 Search Tech Lead at FCx Labs, computing lecturer at SENAC Caruaru and AI-for-health researcher (PhD, UPE · Erasmus+ DCU). Caruaru, Brazil.</sub>
 
----
-
-## 🔹 Professional Summary
-Professor, researcher, and academic coordinator with solid experience in **Programming, Algorithms, Data Science, and Machine Learning** applied to healthcare. Skilled in **AI, MLOps (AWS, MLflow), Explainable AI (XAI)**, and educational innovation. Recognized for leading extension projects, mentoring students, and building international academic bridges through programs like **Erasmus+** and the **Wyden Masterclasses**.
+[Site](https://sebastrogers.github.io) · [Blog](https://sebastrogers.github.io/blog.html) · [LinkedIn](https://www.linkedin.com/in/sebasti%C3%A3o-rog%C3%A9rio-ph-d-aa528533/) · [Google Scholar](https://scholar.google.com.br/citations?user=tWKswL8AAAAJ) · [ORCID](https://orcid.org/0000-0001-8109-697X) · [Lattes](http://lattes.cnpq.br/5589837708731892)
 
 ---
 
-## 🎓 Education
-- **Ph.D. in Computer Engineering** – Universidade de Pernambuco (2020–2024)  
-  - Research in AI and Data Science applied to healthcare (VALERIA, CHIKA, Hansen.ai).  
-  - Erasmus+ Fellow at **Dublin City University (Ireland, 2024)**.  
-- **M.Sc. in Computer Science** – Universidade Federal de Alagoas (2015–2017)  
-  - Dissertation: Sentiment analysis for prejudice detection in text.  
-- **Postgraduate Specialization in Business Intelligence, Big Data & Analytics** – UNOPAR (2021–2022)  
-- **Bachelor of Education in Computer Science (Licenciatura)** – Universidade de Pernambuco (2011–2014)  
+### No que estou trabalhando
 
----
+- 🔎 **Busca semântica** em produção: embeddings, ranking e avaliação de relevância
+- ✍️ Uma **série no blog sobre busca semântica**, do zero ao modelo de embeddings
+- 🎓 Aulas de **Coding, Cloud Computing e Engenharia de Requisitos** no SENAC, com jogos e projetos construídos em sala
+- 🩺 Pesquisa em **IA para saúde pública**: arboviroses, malária e hanseníase
 
-## 💼 Professional Experience
+### Projetos em destaque
 
-### **Academic Coordinator** – UniFavip Wyden (2023–Present)
-- Lead IT undergraduate programs (Computer Science, Systems Analysis & Development).  
-- Manage curriculum design, faculty coordination, and MEC regulatory processes.  
-- Coordinate the **Digital Transformation Lab (LTD)**, integrating academia, industry, and social impact projects.  
+| Projeto | O que é | Links |
+|---|---|---|
+| **Urna Aberta PE 2026** | Guia interativo dos candidatos a governador e senador de Pernambuco: propostas, processos, pesquisas e emendas | [site](https://sebastrogers.github.io/urna-aberta-pe-2026/) · [código](https://github.com/sebastrogers/urna-aberta-pe-2026) |
+| **RSL: IA em Saúde Materna** | Mapa interativo de uma revisão sistemática: grafo de artigos, mapa geográfico e gráficos (Next.js + D3) | [site](https://rsl-eduarda-web.vercel.app) · [código](https://github.com/sebastrogers/rsl-eduarda-web) |
+| **Loja de Roupas** | Projeto da disciplina de Coding: Python, POO, testes com pytest, API FastAPI e front, aula a aula | [código](https://github.com/sebastrogers/loja-roupas-gabarito) |
+| **VALERIA** | Suporte ao diagnóstico diferencial de dengue, chikungunya e zika com ML e MLOps na AWS (dotLAB) | [sobre](https://sebastrogers.github.io/projetos.html) |
+| **IAra** | Vigilância da malária na Amazônia Legal com ML, agrupamento espacial e séries temporais (dotLAB) | [sobre](https://sebastrogers.github.io/projetos.html) |
+| **ZAP Imóveis Scraper** | Crawler com Scrapy + Splash (projeto antigo, ainda o mais estrelado) | [código](https://github.com/sebastrogers/zapimoveis_scraper) |
 
-### **Lecturer** – UniFavip Wyden (2022–Present)
-- Teach **Programming Fundamentals, Algorithms & Data Structures, Python, Java, Cloud Computing, Databases**.  
-- Apply active learning (PBL, flipped classroom, gamification).  
-- Supervise research (PIBIC) and extension projects (FACEPE).  
+### Do blog
 
-### **Ambassador** – Wyden Masterclasses (2025–Present)
-- First Wyden Academic Ambassador.  
-- Organized and mediated masterclasses with professors from **Fordham University, Osgoode Hall Law School, University of North Texas**, among others.  
+<!-- BLOG-POSTS:START -->
+- [Como um modelo aprende a gerar embeddings](https://sebastrogers.github.io/posts/como-um-modelo-aprende-a-gerar-embeddings.html)
+- [O que é um embedding, afinal?](https://sebastrogers.github.io/posts/o-que-e-um-embedding-afinal.html)
+- [Aprender jogando: uma fazenda e uma software house em sala de aula](https://sebastrogers.github.io/posts/aprender-jogando-fazenda-e-software-house.html)
+<!-- BLOG-POSTS:END -->
 
-### **Researcher** – dotLAB Brazil (UPE) (2020–Present)
-- **VALERIA**: AI system for arbovirus differential diagnosis with ML/MLOps AWS.  
-- **CHIKA**: predictive modeling for chronic progression in Chikungunya.  
-- **Hansen.ai**: Explainable AI solution for leprosy diagnosis.  
-- Co-supervised Master’s students, published in international journals and conferences.  
+### Pesquisa
 
-### **Adjunct IT Curator** – EnsineMe (2025–Present)  
-### **Educational Quality Analyst** – EnsineMe (2024–2025)  
-- Content curation and pedagogical validation for IT programs (technical, undergraduate, MBA).  
+- *Predicting Chronic Phase Progression in Chikungunya Patients Using Machine Learning Models*, SBSI 2025
+- *Integrating ML and spatial clustering for malaria case prediction in Brazil*, BMC Infectious Diseases, 2025
+- *Machine learning techniques to support clinical diagnosis of arboviral diseases*, PLOS Neglected Tropical Diseases, 2022
 
-### **Educational Designer** – Joy Education + Proz Educação (2022)  
-- Design and validation of digital educational resources in IT.  
+Prêmios: melhor artigo de área no CONICAT 2025 (chatbot DIGAIR) · 2º lugar na trilha de pesquisa do SBSI 2024. [Lista completa](https://sebastrogers.github.io/publicacoes.html)
 
-### **Lecturer (Technical Programs)**  
-- **ETE Gov. Eduardo Campos (2018–2022)** – Networks, Databases, Programming.  
-- **ETE Antônio Dourado Cavalcanti (2015–2016)** – Programming, OOP, Algorithms.  
+### Stack
 
----
-
-## 📊 Research Focus
-- **Machine Learning & Deep Learning** applied to healthcare.  
-- **MLOps pipelines** (AWS, MLflow, serverless architectures).  
-- **Explainable AI (XAI)** for medical decision-making.  
-- **NLP & Hate Speech detection** in social media (Erasmus+ DCU).  
-
----
-
-## 📄 Selected Publications
-- *Predicting Chronic Phase Progression in Chikungunya Patients Using Machine Learning Models* – SBSI 2025.  
-- *Integrating ML and spatial clustering for malaria case prediction in Brazil* – BMC Infectious Diseases, 2025.  
-- *Binary Models for Arboviruses Classification* – HICSS, 2023.  
-- *Machine learning techniques to support clinical diagnosis of arboviral diseases* – PLOS Neglected Tropical Diseases, 2022.  
-- [More on Lattes CV](http://lattes.cnpq.br/5589837708731892)  
-
----
-
-## 🏆 Awards
-- **Best Paper Award – CONICAT 2025**  
-- **2nd Place – SBSI 2024 (Information Systems Track)**  
-- **Honorable Mention – UniFavip Wyden 2024**  
-- **Academic Star – Wyden 2023**  
-- **Highlight Coordinator – Wyden 2023**  
-
----
-
-## ⚙️ Skills
-- **Languages & Tools:** Python, Java, R, SQL, Spark, Power BI.  
-- **ML/AI:** Scikit-learn, TensorFlow, PyTorch.  
-- **MLOps & Cloud:** AWS (EC2, Lambda, API Gateway, CloudWatch), MLflow, Docker.  
-- **Databases:** MySQL, PostgreSQL, NoSQL (MongoDB).  
-- **Education:** Instructional Design, Active Learning, Curriculum Development.  
-
----
-
-<!--
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`Python` `PyTorch` `scikit-learn` `Transformers` `Busca vetorial` `MLflow` `AWS` `Docker` `SQL` `TypeScript` `Next.js` `FastAPI`
