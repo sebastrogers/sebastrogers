@@ -4,24 +4,22 @@
 
 <p align="center"><a href="https://sebastrogers.github.io"><img alt="Site" src="https://img.shields.io/badge/Site-0b1220?style=flat-square&logo=googlechrome&logoColor=38bdf8"/></a> <a href="https://www.linkedin.com/in/sebasti%C3%A3o-rog%C3%A9rio-ph-d-aa528533/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0b1220?style=flat-square&logo=linkedin&logoColor=38bdf8"/></a> <a href="https://scholar.google.com.br/citations?user=tWKswL8AAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-0b1220?style=flat-square&logo=googlescholar&logoColor=38bdf8"/></a> <a href="https://orcid.org/0000-0001-8109-697X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0b1220?style=flat-square&logo=orcid&logoColor=38bdf8"/></a> <a href="http://lattes.cnpq.br/5589837708731892"><img alt="Lattes" src="https://img.shields.io/badge/Lattes-0b1220?style=flat-square&logo=bookstack&logoColor=38bdf8"/></a></p>
 
-Oi! Sou **System Analyst no time de IA da FCx Labs**, onde lidero o time de busca, e **professor universitário na Faculdade SENAC Caruaru**, no curso de Análise e Desenvolvimento de Sistemas. Também pesquiso **IA aplicada à saúde** no [dotLAB Brazil](https://www.instagram.com/dotlabbrazil/) e sou doutor em Engenharia da Computação pela UPE, com mobilidade Erasmus+ na Dublin City University.
-
-Meu dia a dia é fazer máquina entender o que a pessoa quis dizer, não só o que ela digitou: busca, embeddings e modelos em produção. Na sala de aula, transformo disciplina em jogo e projeto de verdade.
+Sou **System Analyst no time de IA da FCx Labs**, onde atuo como Tech Lead do time de busca, e **professor universitário na Faculdade SENAC Caruaru**, no curso de Análise e Desenvolvimento de Sistemas. Também pesquiso **IA aplicada à saúde** no [dotLAB Brazil](https://www.instagram.com/dotlabbrazil/) e sou doutor em Engenharia da Computação pela UPE, com mobilidade Erasmus+ na Dublin City University.
 
 ```python
 class SebastiaoRogerio:
     trabalho = "System Analyst @ FCx Labs · Tech Lead de busca, time de IA"
     ensino   = "Professor @ Faculdade SENAC Caruaru · Coding, Cloud, Eng. de Requisitos"
     pesquisa = "IA aplicada à saúde @ dotLAB Brazil (UPE)"
-    base     = "Caruaru, PE 🇧🇷"
+    local    = "Caruaru, PE, Brasil"
 
-    def mexendo_agora(self):
+    def areas_de_atuacao(self):
         return {
             "busca":  "recuperação de informação sobre dados em larga escala",
             "nlp":    "embeddings em português: do BERTimbau ao aprendizado contrastivo",
             "mlops":  "modelos em produção com MLflow, Docker e AWS serverless",
             "saude":  "diagnóstico de arboviroses, malária e hanseníase com ML e XAI",
-            "ensino": "disciplinas viradas em jogo e APIs FastAPI construídas aula a aula",
+            "ensino": "aprendizagem baseada em projetos e jogos educacionais",
         }
 ```
 
