@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Sebastião Rogério — System Analyst, busca e IA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#1e2a44"/>
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+
+  <!-- embedding space: points and nearest-neighbour links -->
+  <g opacity="0.9">
+    <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.4">
+      <line x1="905" y1="95" x2="968" y2="128"/>
+      <line x1="968" y1="128" x2="1030" y2="88"/>
+      <line x1="968" y1="128" x2="1002" y2="190"/>
+      <line x1="1002" y1="190" x2="1078" y2="172"/>
+      <line x1="1030" y1="88" x2="1098" y2="112"/>
+      <line x1="1078" y1="172" x2="1098" y2="112"/>
+      <line x1="930" y1="215" x2="1002" y2="190"/>
+    </g>
+    <g fill="#38bdf8">
+      <circle cx="905" cy="95" r="5"/><circle cx="1030" cy="88" r="4"/>
+      <circle cx="1002" cy="190" r="5"/><circle cx="930" cy="215" r="4"/>
+      <circle cx="1098" cy="112" r="4"/><circle cx="1078" cy="172" r="5"/>
+    </g>
+    <circle cx="968" cy="128" r="9" fill="#a78bfa"/>
+    <circle cx="968" cy="128" r="22" fill="none" stroke="#a78bfa" stroke-opacity="0.5" stroke-dasharray="4 5"/>
+    <text x="992" y="252" class="mono" font-size="13" fill="#64748b">query → top-k vizinhos</text>
+  </g>
+
+  <text x="64" y="92" class="mono" font-size="16" fill="#64748b">$ whoami</text>
+  <text x="64" y="146" class="sans" font-size="46" font-weight="700" fill="#f1f5f9">Sebastião Rogério</text>
+  <rect x="64" y="164" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="64" y="206" class="sans" font-size="22" fill="#cbd5e1">System Analyst · Tech Lead de busca no time de IA da FCx Labs</text>
+  <text x="64" y="240" class="sans" font-size="18" fill="#94a3b8">Professor na Faculdade SENAC Caruaru · PhD em Engenharia da Computação</text>
+</svg>
