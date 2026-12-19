@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Sebastião Rogério, System Analyst and Search Tech Lead at FCx Labs" width="100%"/>
+  <img src="assets/banner-en.svg" alt="Sebastião Rogério, System Analyst and Search Tech Lead at FCx Labs" width="100%"/>
 </p>
 
 <p align="center"><a href="https://sebastrogers.github.io"><img alt="Site" src="https://img.shields.io/badge/Site-0b1220?style=flat-square&logo=googlechrome&logoColor=38bdf8"/></a> <a href="https://www.linkedin.com/in/sebasti%C3%A3o-rog%C3%A9rio-ph-d-aa528533/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0b1220?style=flat-square&logo=linkedin&logoColor=38bdf8"/></a> <a href="https://scholar.google.com.br/citations?user=tWKswL8AAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-0b1220?style=flat-square&logo=googlescholar&logoColor=38bdf8"/></a> <a href="https://orcid.org/0000-0001-8109-697X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0b1220?style=flat-square&logo=orcid&logoColor=38bdf8"/></a> <a href="http://lattes.cnpq.br/5589837708731892"><img alt="Lattes" src="https://img.shields.io/badge/Lattes-0b1220?style=flat-square&logo=bookstack&logoColor=38bdf8"/></a></p>
